@@ -1,0 +1,29 @@
+{
+  "swarms": {
+    "swarm-1795928372448-nzrfiq": {
+      "swarmId": "swarm-1795928372448-nzrfiq",
+      "topology": "hierarchical",
+      "maxAgents": 5,
+      "status": "running",
+      "agents": [
+        "agent-1795928375842-sc9lny",
+        "agent-1795928378856-9zgd5v",
+        "agent-1795928381922-7x3ebo",
+        "agent-1795928385055-u1i8ha",
+        "agent-1795928388182-qlmpdu"
+      ],
+      "tasks": [],
+      "config": {
+        "topology": "hierarchical",
+        "maxAgents": 5,
+        "strategy": "specialized",
+        "communicationProtocol": "message-bus",
+        "autoScaling": true,
+        "consensusMechanism": "majority"
+      },
+      "createdAt": "2026-11-29T04:59:32.448Z",
+      "updatedAt": "2026-11-29T04:59:32.448Z"
+    }
+  },
+  "version": "3.0.0"
+}

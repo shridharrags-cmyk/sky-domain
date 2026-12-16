@@ -1,0 +1,85 @@
+{
+  "agents": {
+    "agent-1795928375842-sc9lny": {
+      "agentId": "agent-1795928375842-sc9lny",
+      "agentType": "coder",
+      "name": "asset-3d-engineer",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "timeout": 300,
+        "autoTools": true
+      },
+      "createdAt": "2026-11-29T04:59:35.842Z",
+      "model": "sonnet",
+      "modelRoutedBy": "default"
+    },
+    "agent-1795928378856-9zgd5v": {
+      "agentId": "agent-1795928378856-9zgd5v",
+      "agentType": "architect",
+      "name": "shader-vfx-architect",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "timeout": 300,
+        "autoTools": true
+      },
+      "createdAt": "2026-11-29T04:59:38.856Z",
+      "model": "opus",
+      "modelRoutedBy": "default"
+    },
+    "agent-1795928381922-7x3ebo": {
+      "agentId": "agent-1795928381922-7x3ebo",
+      "agentType": "coder",
+      "name": "engine-combat-coder",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "timeout": 300,
+        "autoTools": true
+      },
+      "createdAt": "2026-11-29T04:59:41.922Z",
+      "model": "sonnet",
+      "modelRoutedBy": "default"
+    },
+    "agent-1795928385055-u1i8ha": {
+      "agentId": "agent-1795928385055-u1i8ha",
+      "agentType": "coder",
+      "name": "hud-mobile-ux-designer",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "timeout": 300,
+        "autoTools": true
+      },
+      "createdAt": "2026-11-29T04:59:45.055Z",
+      "model": "sonnet",
+      "modelRoutedBy": "default"
+    },
+    "agent-1795928388182-qlmpdu": {
+      "agentId": "agent-1795928388182-qlmpdu",
+      "agentType": "tester",
+      "name": "qa-perf-verifier",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "timeout": 300,
+        "autoTools": true
+      },
+      "createdAt": "2026-11-29T04:59:48.182Z",
+      "model": "sonnet",
+      "modelRoutedBy": "default"
+    }
+  },
+  "version": "3.0.0"
+}

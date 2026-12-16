@@ -1,0 +1,10 @@
+{
+  "id": "swarm-1795928372448-nzrfiq",
+  "topology": "hierarchical",
+  "maxAgents": 5,
+  "strategy": "development",
+  "v3Mode": false,
+  "permissions": null,
+  "initializedAt": "2026-11-29T04:59:32.448Z",
+  "status": "ready"
+}

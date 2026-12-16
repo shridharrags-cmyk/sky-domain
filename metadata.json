@@ -1,0 +1,6 @@
+{
+  "name": "Lohegaon 28 — Su-30MKI Tactical Fighter & Chair-Fly Simulator",
+  "description": "Night and twilight 3D tactical fighter jet simulator and interactive Sukhoi Su-30MKI spatial chair-flying cockpit trainer set at Lohegaon Air Force Station, Pune (VAPO, Runway 28).",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
